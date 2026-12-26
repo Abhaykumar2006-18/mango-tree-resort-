@@ -21,7 +21,7 @@ const Form = () => {
   const handleSubmit = (e) => {
     e.preventDefault();
 
-    const whatsappNumber = "918958366236"; // ✅ your number
+    const whatsappNumber = "919528922619"; // ✅ your number
 
     const text = `New Booking Request - Mango Tree Resorts
 
